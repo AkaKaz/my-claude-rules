@@ -1,0 +1,13 @@
+{
+  "name": "my-claude-rules",
+  "owner": { "name": "AkaKaz" },
+  "metadata": { "pluginRoot": "./plugins" },
+  "plugins": [
+    {
+      "name": "kazuma-cc",
+      "source": "kazuma-cc",
+      "category": "development",
+      "description": "Personal Claude Code standards: a fake-CI guard hook and a git-hygiene commit skill."
+    }
+  ]
+}
